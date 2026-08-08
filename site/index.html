@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+        />
+        <meta
+            name="description"
+            content="Steven Yang — software engineer and indie game developer"
+        />
+        <title>Steven Yang — Developer</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main class="dev-page">
+            <canvas class="dev-network" aria-hidden="true"></canvas>
+            <header class="site-header dev-site-header">
+                <a class="wordmark" href="index.html">Steven Yang</a>
+                <div class="header-actions">
+                    <div class="theme-toggle-hit">
+                        <button
+                            class="theme-toggle"
+                            type="button"
+                            data-theme-toggle
+                            aria-label="Use dark color theme"
+                            aria-pressed="false"
+                        ></button>
+                    </div>
+                    <button
+                        class="menu-toggle"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                    >
+                        <span></span>
+                    </button>
+                </div>
+                <nav class="site-nav" aria-label="Primary">
+                    <a aria-current="page" href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="darktable.html">Darkroom</a>
+                </nav>
+            </header>
+            <section class="dev-card" aria-labelledby="developer-name">
+                <span class="eyebrow"
+                    >Software developer · Indie game developer</span
+                >
+                <h1 id="developer-name">Steven Yang</h1>
+                <p class="dev-blurb">
+                    I build reliable software, thoughtful tools, and playful
+                    worlds.
+                </p>
+                <nav class="dev-links" aria-label="Developer links">
+                    <a href="assets/resume.pdf">Resume</a>
+                    <a
+                        href="https://github.com/stevenya97"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/stevenya97"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >LinkedIn</a
+                    >
+                    <a
+                        href="https://bsky.app/profile/stevenyang.dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Bluesky</a
+                    >
+                    <a href="mailto:hello@stevenyang.dev">Email</a>
+                </nav>
+            </section>
+            <span class="dev-copyright">© 2026 Steven Yang</span>
+            <span class="dev-footer"
+                >Charlotte, NC <span aria-hidden="true">/</span>
+                <a href="mailto:hello@stevenyang.dev"
+                    >hello@stevenyang.dev</a
+                ></span
+            >
+        </main>
+        <script src="script.js"></script>
+        <script src="theme.js"></script>
+        <script src="dev-animation.js"></script>
+    </body>
+</html>

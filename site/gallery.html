@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+        />
+        <meta name="description" content="Design work by Steven Yang" />
+        <title>Gallery — Steven Yang</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="wordmark" href="index.html">Steven Yang</a>
+            <button
+                class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a aria-current="page" href="gallery.html">Gallery</a>
+                <a href="darktable.html">Darkroom</a>
+            </nav>
+        </header>
+        <main class="page-shell">
+            <section class="page-intro">
+                <nav class="breadcrumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a
+                    ><span aria-hidden="true">/</span
+                    ><span class="current">Gallery</span>
+                </nav>
+                <div>
+                    <span class="eyebrow">03 / Design work</span>
+                    <h1>Things made to be seen.</h1>
+                </div>
+                <p>
+                    Selected visual work. Hover for context, follow an
+                    associated project when available, or click an image to open
+                    it larger.
+                </p>
+            </section>
+            <section class="content-section">
+                <div class="design-grid">
+                    <figure class="design-card">
+                        <button
+                            class="design-trigger"
+                            data-lightbox
+                            data-src="assets/images/design-01.svg"
+                            data-alt="Warm editorial interface study"
+                        >
+                            <img
+                                src="assets/images/design-01.svg"
+                                alt="Warm editorial interface study"
+                            />
+                        </button>
+                        <figcaption class="design-caption">
+                            <span>01 — Editorial system</span
+                            ><a href="projects.html#project-one"
+                                >View project ↗</a
+                            >
+                        </figcaption>
+                    </figure>
+                    <figure class="design-card">
+                        <button
+                            class="design-trigger"
+                            data-lightbox
+                            data-src="assets/images/design-02.svg"
+                            data-alt="Dark game interface study"
+                        >
+                            <img
+                                src="assets/images/design-02.svg"
+                                alt="Dark game interface study"
+                            />
+                        </button>
+                        <figcaption class="design-caption">
+                            <span>02 — Game interface</span
+                            ><a href="projects.html#project-two"
+                                >View project ↗</a
+                            >
+                        </figcaption>
+                    </figure>
+                    <figure class="design-card">
+                        <button
+                            class="design-trigger"
+                            data-lightbox
+                            data-src="assets/images/design-03.svg"
+                            data-alt="Colorful tool dashboard study"
+                        >
+                            <img
+                                src="assets/images/design-03.svg"
+                                alt="Colorful tool dashboard study"
+                            />
+                        </button>
+                        <figcaption class="design-caption">
+                            <span>03 — Tool exploration</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="design-card">
+                        <button
+                            class="design-trigger"
+                            data-lightbox
+                            data-src="assets/images/design-04.svg"
+                            data-alt="Minimal black and white poster study"
+                        >
+                            <img
+                                src="assets/images/design-04.svg"
+                                alt="Minimal black and white poster study"
+                            />
+                        </button>
+                        <figcaption class="design-caption">
+                            <span>04 — Visual study</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+        </main>
+        <div
+            class="lightbox"
+            aria-hidden="true"
+            role="dialog"
+            aria-label="Expanded design image"
+        >
+            <button class="lightbox-close" aria-label="Close image">×</button
+            ><img src="" alt="" />
+        </div>
+        <footer class="site-footer">
+            <span>© 2026 Steven Yang</span><span>Gallery</span>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
