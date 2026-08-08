@@ -12,6 +12,7 @@
             content="Steven Yang — software engineer and indie game developer"
         />
         <title>Steven Yang — Developer</title>
+        <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="styles.css" />
     </head>
     <body>
@@ -19,26 +20,14 @@
             <canvas class="dev-network" aria-hidden="true"></canvas>
             <header class="site-header dev-site-header">
                 <a class="wordmark" href="index.html">Steven Yang</a>
-                <div class="header-actions">
-                    <div class="theme-toggle-hit">
-                        <button
-                            class="theme-toggle"
-                            type="button"
-                            data-theme-toggle
-                            aria-label="Use dark color theme"
-                            aria-pressed="false"
-                        ></button>
-                    </div>
-                    <button
-                        class="menu-toggle"
-                        aria-label="Toggle navigation"
-                        aria-expanded="false"
-                    >
-                        <span></span>
-                    </button>
-                </div>
+                <button
+                    class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                </button>
                 <nav class="site-nav" aria-label="Primary">
-                    <a aria-current="page" href="index.html">Home</a>
                     <a href="about.html">About</a>
                     <a href="projects.html">Projects</a>
                     <a href="gallery.html">Gallery</a>
@@ -77,6 +66,15 @@
                     <a href="mailto:hello@stevenyang.dev">Email</a>
                 </nav>
             </section>
+            <div class="theme-toggle-hit dev-theme-control">
+                <button
+                    class="theme-toggle"
+                    type="button"
+                    data-theme-toggle
+                    aria-label="Use dark color theme"
+                    aria-pressed="false"
+                ></button>
+            </div>
             <span class="dev-copyright">© 2026 Steven Yang</span>
             <span class="dev-footer"
                 >Charlotte, NC <span aria-hidden="true">/</span>
