@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+        />
+        <meta
+            name="description"
+            content="Darkroom photography by Steven Yang"
+        />
+        <title>Darkroom — Steven Yang</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body class="darkroom-page">
+        <header class="site-header">
+            <a class="wordmark" href="index.html">Steven Yang</a
+            ><button
+                class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="about.html">About</a
+                ><a href="projects.html">Projects</a
+                ><a href="gallery.html">Gallery</a
+                ><a aria-current="page" href="darktable.html">Darkroom</a
+            </nav>
+        </header>
+        <main class="page-shell">
+            <section class="page-intro">
+                <nav class="breadcrumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a
+                    ><span aria-hidden="true">/</span
+                    ><span class="current">Darkroom</span>
+                </nav>
+                <div>
+                    <span class="eyebrow">04 / Darkroom</span>
+                    <h1>Light, distance, passing moments.</h1>
+                </div>
+                <p>
+                    Replace the local placeholder images below with your own
+                    photographs. Select any image to view it larger.
+                </p>
+            </section>
+            <section class="content-section">
+                <div class="gallery-grid">
+                    <button
+                        class="gallery-item"
+                        data-lightbox
+                        data-src="assets/images/photograph-01.svg"
+                        data-alt="Abstract warm-toned landscape"
+                    >
+                        <img
+                            src="assets/images/photograph-01.svg"
+                            alt="Abstract warm-toned landscape"
+                        /><span class="gallery-caption"
+                            >01 — Late afternoon</span
+                        ></button
+                    ><button
+                        class="gallery-item"
+                        data-lightbox
+                        data-src="assets/images/photograph-02.svg"
+                        data-alt="Abstract blue-toned study"
+                    >
+                        <img
+                            src="assets/images/photograph-02.svg"
+                            alt="Abstract blue-toned study"
+                        /><span class="gallery-caption"
+                            >02 — Blue hour</span
+                        ></button
+                    ><button
+                        class="gallery-item"
+                        data-lightbox
+                        data-src="assets/images/photograph-03.svg"
+                        data-alt="Abstract green-toned study"
+                    >
+                        <img
+                            src="assets/images/photograph-03.svg"
+                            alt="Abstract green-toned study"
+                        /><span class="gallery-caption">03 — Field notes</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+        <div
+            class="lightbox"
+            aria-hidden="true"
+            role="dialog"
+            aria-label="Expanded photograph"
+        >
+            <button class="lightbox-close" aria-label="Close photograph">
+                ×</button
+            ><img src="" alt="" />
+        </div>
+        <footer class="site-footer">
+            <span>© 2026 Steven Yang</span><span>Darkroom</span>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

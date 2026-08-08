@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title description">
+  <title id="title">Portrait placeholder</title>
+  <desc id="description">A neutral placeholder illustration for a profile photo.</desc>
+  <rect width="800" height="1000" fill="#d8d4cc"/>
+  <circle cx="400" cy="350" r="135" fill="#9d9a91"/>
+  <path d="M170 850c20-190 105-285 230-285s210 95 230 285" fill="#9d9a91"/>
+  <path d="M0 850h800v150H0z" fill="#bbb7af"/>
+</svg>
